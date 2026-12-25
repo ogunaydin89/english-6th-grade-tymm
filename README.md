@@ -26,7 +26,7 @@ The idea is simple: pupils already know this grammar in Turkish. Each lesson tak
 | Notebook | What pupils copy |
 | Fox | A short game about our usual mistakes, if there is time |
 
-Not every lesson has every step. Exam, project and spare lessons have their own.
+Not every lesson has every step. Practice, project and game lessons have their own.
 
 **Sound:** tap a speaker once for normal speed and again for slow.
 
@@ -52,6 +52,6 @@ The lessons and the page are © 2026 Ogün Aydın, licensed under [CC BY-NC-SA 4
 
 **The recordings are not part of that license.** They were made with Microsoft's Emma, Ava, Jenny, Andrew and Brian voices and are included only so that the lessons can be heard in class. You may pass the whole file on to colleagues; please don’t take the recordings out for other uses.
 
-**The fonts inside the page keep their own licenses:** [Noto Sans](LICENSE-Noto-Sans.txt) (SIL Open Font License 1.1) and [DejaVu Sans](LICENSE-DejaVu.txt).
+**The fonts inside the page keep their own licenses:** Noto Sans (SIL Open Font License 1.1) and DejaVu Sans. Both license texts are at the end of `english-6.html`.
 
 The order of topics, grammar and vocabulary follows the Ministry of National Education's [Grade 6 English curriculum](https://tymm.meb.gov.tr/ogretim-programlari/ders/ingilizce-dersi-temel-egitim). This is a teacher's own work, not an official publication of the Ministry.
