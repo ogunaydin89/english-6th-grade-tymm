@@ -28,7 +28,7 @@ Not every lesson has every step. Practice, project and game lessons have their o
 
 **Sound:** tap a speaker once for normal speed and again for slow.
 
-**Packs** are short lists to copy into the notebook: pronouns, numbers, days, months, colours, animals, time words and question words. Tap a word there too to hide or show its Turkish.
+**Packs** are short lists to copy into the notebook: pronouns, numbers, days, months, colours, animals, time words, how often, question words and short linking words. Tap a word there too to hide or show its Turkish.
 
 **Who's next?** picks a pupil and gives everyone a turn before anyone gets a second. Choose *Class lists* to type or paste your classes. Each class keeps its own place in the lessons. Names and places stay in that browser on that computer and are never sent anywhere. To carry them to another board, use *Save as a file*, then *Open a file* on the other board.
 
@@ -40,7 +40,7 @@ Altıncı sınıf İngilizce için 61 akıllı tahta dersi (31 Aralık – Hazir
 
 Dil bilgisi ve sözcükler önce doğrudan, Türkçeden yola çıkarak öğretilir, sonra alıştırma yapılır. Öğrencilerin önceki yıllardan bir şey bildiği varsayılmaz. Hoparlöre bir kez dokununca normal, ikinci kez dokununca yavaş okur.
 
-*Packs*, deftere yazılacak kısa listelerdir: zamirler, sayılar, günler, aylar, renkler, hayvanlar, zaman ve soru sözcükleri.
+*Packs*, deftere yazılacak kısa listelerdir: zamirler, sayılar, günler, aylar, renkler, hayvanlar, zaman ve sıklık sözcükleri, soru sözcükleri ve kısa bağlaçlar.
 
 *Who's next?* tahtaya kalkacak öğrenciyi seçer. İsimleri *Class lists* bölümünden bir kez yazarsınız ve yalnızca o bilgisayarda kalırlar.
 
@@ -50,6 +50,6 @@ The lessons and the page are © 2026 Ogün Aydın, licensed under [CC BY-NC-SA 4
 
 **The recordings are not part of that license.** They were made with Microsoft's Emma, Ava, Jenny, Andrew and Brian voices and are included only so that the lessons can be heard in class. You may pass the whole file on to colleagues; please don’t take the recordings out for other uses.
 
-**The fonts inside the page keep their own licenses:** Noto Sans (SIL Open Font License 1.1) and DejaVu Sans. Both license texts are at the end of `english-6.html`.
+**The fonts inside the page keep their own licenses:** Noto Sans (SIL Open Font License 1.1) and DejaVu Sans. Both license texts are inside `english-6.html`.
 
 The order of topics, grammar and vocabulary follows the Ministry of National Education's [Grade 6 English curriculum](https://tymm.meb.gov.tr/ogretim-programlari/ders/ingilizce-dersi-temel-egitim). This is a teacher's own work, not an official publication of the Ministry.
