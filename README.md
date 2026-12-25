@@ -2,8 +2,6 @@
 
 61 smartboard lessons for Grade 6 English in Türkiye (TYMM, 2026-2027), from 31 December to the end of June. They start in the second half of Theme 3 (comparing people and things) and go on to the end of Theme 8, three lessons a week. *Have got*, *whose*, body parts and clothes come before them and are not included. Prepared by **Ogün Aydın**.
 
-![A Turkish sentence taken apart and rebuilt in English](unpack.png)
-
 The idea is simple: pupils already know this grammar in Turkish. Each lesson takes a Turkish sentence apart, shows where every piece goes in English, and then builds new sentences with the same pieces.
 
 - Grammar and words are taught directly, with Turkish, before any practice.
