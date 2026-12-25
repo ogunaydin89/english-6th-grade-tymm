@@ -32,8 +32,6 @@ Not every lesson has every step. Exam, project and spare lessons have their own.
 
 **Packs** are short lists to copy into the notebook: pronouns, numbers, days, months, colours, animals, time words and question words. Tap a word there too to hide or show its Turkish.
 
-**Unit words** has every word pupils need from the pages of units 4 to 8, up to 24 on a screen, in letters big enough for the back row. Each word appears once, in the first unit that uses it, with the meaning it has there. It comes back later only if it has a new meaning. Tap a word to hide or show its Turkish, or do it for all of them.
-
 **Who's next?** picks a pupil and gives everyone a turn before anyone gets a second. Choose *Class lists* to type or paste your classes. Each class keeps its own place in the lessons. Names and places stay in that browser on that computer and are never sent anywhere. To carry them to another board, use *Save as a file*, then *Open a file* on the other board.
 
 ## Türkçe
@@ -45,8 +43,6 @@ Altıncı sınıf İngilizce için 61 akıllı tahta dersi (31 Aralık – Hazir
 Dil bilgisi ve sözcükler önce doğrudan, Türkçeden yola çıkarak öğretilir, sonra alıştırma yapılır. Öğrencilerin önceki yıllardan bir şey bildiği varsayılmaz. Hoparlöre bir kez dokununca normal, ikinci kez dokununca yavaş okur.
 
 *Packs*, deftere yazılacak kısa listelerdir: zamirler, sayılar, günler, aylar, renkler, hayvanlar, zaman ve soru sözcükleri.
-
-*Unit words*, 4–8. ünitelerin sayfalarındaki gerekli sözcükleri en arka sıradan okunacak büyüklükte, ekran başına en çok 24 sözcük olarak gösterir. Her sözcük, ilk geçtiği ünitede ve oradaki anlamıyla bir kez yer alır; sonraki ünitelerde ancak yeni bir anlamı varsa yeniden çıkar. Sözcüğe dokununca Türkçesi gizlenir ya da görünür.
 
 *Who's next?* tahtaya kalkacak öğrenciyi seçer. İsimleri *Class lists* bölümünden bir kez yazarsınız ve yalnızca o bilgisayarda kalırlar.
 
